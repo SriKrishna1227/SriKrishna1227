@@ -1,6 +1,6 @@
 # Hi, I'm Sri Krishna 👋
 
-### Power BI & Microsoft Fabric Developer | DAX | SQL | Data Modeling
+### Power BI Developer | Azure LogicApps | Fabric | DAX | SQL | Data Modeling
 
 I build fast, secure, client-facing BI solutions for financial services and digital payments. 4+ years of experience turning slow, manual reporting into star-schema models, automated pipelines and dashboards that business teams actually use.
 
